@@ -53,22 +53,22 @@ const FUEL_ICON =
 
 const CATEGORIES = [
   {
-    t: "Thanksgiving Dinner & Groceries",
-    d: "Turkeys, roasts, pies, sides, baking staples, and bulk pantry essentials for the whole table.",
+    t: "Dinner & Groceries",
+    d: "Hams, roasts, desserts, party platters, baking staples, and bulk pantry essentials for the whole table.",
     icon: PIE_ICON,
   },
   {
-    t: "Black Friday TVs & Tech",
-    d: "4K televisions, laptops, tablets, headphones, and smart home devices at Black Friday prices.",
+    t: "TVs & Tech",
+    d: "4K televisions, laptops, tablets, headphones, and smart home devices at member-only prices.",
     icon: TV_ICON,
   },
   {
-    t: "Christmas Gifts & Toys",
-    d: "Toys, games, gift sets, holiday decor, and stocking stuffers for everyone on your list.",
+    t: "Gifts & Toys",
+    d: "Toys, games, gift sets, home decor, and stocking stuffers for everyone on your list.",
     icon: GIFT_ICON,
   },
   {
-    t: "Holiday Travel Gas & Auto Care",
+    t: "Gas & Auto Care",
     d: "Discounted fuel for holiday road trips, plus tires, batteries, and winter-ready auto service.",
     icon: FUEL_ICON,
   },
@@ -291,8 +291,7 @@ export default function CostcoRewardLander() {
               {"The Costco Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-                Discover how members are unlocking hidden discount codes on Thanksgiving dinner, Black Friday TVs and
-                tech, Christmas gifts and toys, and holiday travel this season.
+                Discover how members are unlocking hidden discount codes on groceries, TVs, tech, toys, gas, and Christmas gifts this season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>

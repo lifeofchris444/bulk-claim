@@ -13,7 +13,7 @@ const SITE_URL = "https://www.costcodiscounts.com"
 const SITE_NAME = "Costco Discounts"
 const TITLE = "The Costco Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how members are unlocking hidden discount codes on Thanksgiving dinner, Black Friday TVs and tech, Christmas gifts and toys, and holiday travel this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how members are unlocking hidden discount codes on groceries, TVs, tech, toys, gas, and Christmas gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,16 +25,14 @@ export const metadata: Metadata = {
     "Costco promo code",
     "Costco discounts",
     "Costco coupons",
-    "Costco Black Friday deals",
     "Costco holiday deals",
-    "Costco Thanksgiving deals",
-    "Thanksgiving dinner groceries",
-    "Black Friday TV deals",
-    "Christmas gifts and toys",
+    "Costco grocery deals",
+    "Costco TV deals",
+    "Costco toy deals",
     "Christmas shopping deals",
     "holiday season savings",
     "Costco gas discounts",
-    "holiday travel gas deals",
+    "holiday travel savings",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -64,9 +62,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1536,
-        height: 1024,
-        alt: "A pumpkin pie and Thanksgiving groceries, a flat-screen TV with a Black Friday price tag, and red-wrapped Christmas gifts with toys arranged on a deep Costco blue background with snowflakes",
+        width: 1200,
+        height: 630,
+        alt: "A glazed ham and groceries, a flat-screen TV with a red discount tag, and red-wrapped Christmas gifts with toys arranged on a deep Costco blue background with snowflakes",
       },
     ],
   },
